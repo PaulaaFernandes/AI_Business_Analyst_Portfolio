@@ -101,4 +101,3 @@ The tools used in this project were selected to develop an analytical workflow c
 SQL was selected as the primary analytical language for this project, while Python was used to support data preparation and the transfer of data between different tools.
 
 Power BI was selected to communicate analytical findings through visualizations and an interactive dashboard. As the project was developed on macOS, I used the browser-based version of Power BI rather than Power BI Desktop.
-
