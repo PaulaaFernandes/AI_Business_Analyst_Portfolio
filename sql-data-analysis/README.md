@@ -102,21 +102,3 @@ SQL was selected as the primary analytical language for this project, while Pyth
 
 Power BI was selected to communicate analytical findings through visualizations and an interactive dashboard. As the project was developed on macOS, I used the browser-based version of Power BI rather than Power BI Desktop.
 
-## 5. Tools and Technologies
-
-The tools used in this project were selected to develop an analytical workflow covering data preparation, database management, data analysis and business intelligence.
-
-| Tool | Purpose |
-|---|---|
-| Visual Studio Code | Development environment |
-| Python | Data preparation, import and export |
-| Pandas | Data manipulation and file conversion |
-| SQLite | Relational database management |
-| SQL | Data exploration, cleaning, transformation and KPI calculations |
-| Power BI Service | Data visualization and dashboard development |
-| Markdown | Project documentation |
-| ChatGPT | AI-assisted learning, technical guidance and troubleshooting |
-
-SQL was selected as the primary analytical language for this project, while Python was used to support data preparation and the transfer of data between different tools.
-
-Power BI was selected to communicate analytical findings through visualizations and an interactive dashboard. As the project was developed on macOS, I used the browser-based version of Power BI rather than Power BI Desktop.
